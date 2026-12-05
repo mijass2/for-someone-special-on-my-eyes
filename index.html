@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A little note from the heart, made just for Nabilah."
+    />
+    <meta name="theme-color" content="#170d28" />
+    <title>A Little Note for Nabilah 💌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="sparkles" aria-hidden="true"></div>
+    <div class="hearts" aria-hidden="true"></div>
+
+    <main class="page">
+      <article class="letter-card" aria-labelledby="headline">
+        <div class="card-glow" aria-hidden="true"></div>
+        <div class="top-note"><span class="tiny-heart">♥</span> A NOTE FROM THE HEART</div>
+
+        <div class="hero-heart" aria-hidden="true">
+          <span class="heart-orbit orbit-one">♡</span>
+          <span class="heart-orbit orbit-two">✦</span>
+          <span class="heart-main">♥</span>
+        </div>
+
+        <p class="eyebrow">To someone very special</p>
+        <h1 id="headline">Nabilah<span class="name-comma">,</span></h1>
+        <div class="divider" aria-hidden="true"><span>✦</span></div>
+
+        <p class="message">
+          There’s something I’ve been meaning to tell you…
+        </p>
+        <p class="confession">
+          You make ordinary days feel a little brighter. Your laugh, your
+          kindness, and the way you see the world have found a very special
+          place in my heart.
+        </p>
+        <p class="question">Would you let me take you on a date?</p>
+
+        <div class="choices" aria-label="Your answer">
+          <button class="button button-yes" id="yes-button" type="button">
+            Yes <span aria-hidden="true">❤️</span>
+          </button>
+          <button class="button button-no" id="no-button" type="button">
+            No <span aria-hidden="true">🙈</span>
+          </button>
+        </div>
+
+        <p class="response" id="response" role="status" aria-live="polite"></p>
+        <p class="footnote">Whatever your answer, thank you for being you. <span>♡</span></p>
+      </article>
+      <p class="page-footer">MADE WITH A LITTLE COURAGE <span>✦</span></p>
+    </main>
+  </body>
+</html>
